@@ -1,0 +1,143 @@
+.table-container {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.articles-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.articles-table thead {
+  background-color: #ff6600;
+  color: white;
+}
+
+.articles-table th {
+  padding: 16px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.articles-table tbody tr {
+  border-bottom: 1px solid #e0e0e0;
+  transition: background-color 0.2s;
+}
+
+.articles-table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+.articles-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.articles-table td {
+  padding: 16px;
+  vertical-align: top;
+}
+
+.title-cell {
+  max-width: 400px;
+  font-weight: 500;
+  color: #333;
+}
+
+.author-cell {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.date-cell {
+  color: #666;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.action-cell {
+  text-align: center;
+}
+
+.delete-button {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.delete-button:hover {
+  background-color: #c82333;
+  transform: translateY(-1px);
+}
+
+.delete-button:active {
+  transform: translateY(0);
+}
+
+.loading-container,
+.error-container,
+.empty-container {
+  text-align: center;
+  padding: 40px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.loading-container p,
+.empty-container p {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.error-message {
+  color: #dc3545;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.retry-button {
+  background-color: #ff6600;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.retry-button:hover {
+  background-color: #e55a00;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .articles-table {
+    font-size: 0.85rem;
+  }
+
+  .articles-table th,
+  .articles-table td {
+    padding: 12px 8px;
+  }
+
+  .title-cell {
+    max-width: 200px;
+  }
+
+  .date-cell {
+    white-space: normal;
+    font-size: 0.8rem;
+  }
+}
+
